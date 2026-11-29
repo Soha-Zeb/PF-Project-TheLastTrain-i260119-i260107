@@ -1,6 +1,5 @@
 # The Last Train
 
-Programming Fundamentals semester project — FAST-NUCES
 
 **Group members:** Nayab Idrees (i260107) and Soha Zeb (i260119)
 
