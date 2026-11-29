@@ -19,14 +19,14 @@ bool saveGameStateToFile(const char* filename, int playerFloor, int playerRoom,
         cout << "Error: could not open " << filename << " for saving." << endl;
         return false;}
 
-    fout << "PLAYER FLOOR " << playerFloor << endl;
-    fout << "PLAYER ROOM "<<playerRoom << endl;
+    fout << "PLAYER_FLOOR " << playerFloor << endl;
+    fout << "PLAYER_ROOM "<<playerRoom << endl;
     fout << "ENERGY " << energy << endl;
     fout << "TIME " << time << endl;
     fout << "SCORE " << score << endl;
-    fout << "EMERGENCY TRIPS " <<emergencyTripsLeft <<endl;
+    fout << "EMERGENCY_TRIPS " <<emergencyTripsLeft <<endl;
 
-    fout << "INVENTORY COUNT " <<inventoryCount<< endl;
+    fout << "INVENTORY_COUNT " <<inventoryCount<< endl;
     fout << "INVENTORY";
     for (int i = 0; i<inventoryCount;i++){
         fout << " " << inventory[i];}
